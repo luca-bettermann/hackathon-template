@@ -43,7 +43,7 @@ mklink /J .claude\skills .agents\skills
 
 ## Beyond the hackathon
 
-The skills are [agent-harness](https://github.com/luca-bettermann/agent-harness) v1.0.0, built from [Matt Pocock's skills](https://github.com/mattpocock/skills). For your own projects, install them with `npx skills add luca-bettermann/agent-harness -g` and run `/setup-agent-harness` in each project.
+The skills are [agent-harness](https://github.com/luca-bettermann/agent-harness) v0.1.0, built from [Matt Pocock's skills](https://github.com/mattpocock/skills). For your own projects, install them with `npx skills add luca-bettermann/agent-harness -g` and run `/setup-agent-harness` in each project.
 
 ## License
 
